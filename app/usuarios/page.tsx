@@ -21,7 +21,7 @@ export default async function UsuariosPage() {
 
     // Si no tiene permiso de consulta, lo mandamos al inicio
     if (rows.length === 0 || rows[0].BitConsulta === 0) {
-      redirect("/Principal");
+      redirect("/principal");
     }
     
     permisos = {
